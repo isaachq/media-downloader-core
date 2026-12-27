@@ -68,6 +68,7 @@ jobs:
           name: youtube-probe
           path: ${{ runner.temp }}/youtube-probe.json
           if-no-files-found: warn
+          retention-days: 7
       # a pull request only fails on a broken probe; the schedule raises (or closes) the alert
       - name: Verdict
         env:

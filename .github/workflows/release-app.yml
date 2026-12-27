@@ -80,6 +80,7 @@ jobs:
             app/dist/*.deb
             app/dist/*.rpm
           if-no-files-found: error
+          retention-days: 7
 
   release:
     needs: build

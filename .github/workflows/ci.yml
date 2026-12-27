@@ -214,7 +214,7 @@ jobs:
         with:
           name: e2e-results-${{ matrix.os }}
           path: app/test-results
-          retention-days: 14
+          retention-days: 7
           if-no-files-found: ignore
       # packaging breaks quietly (a missing tool, a bad target): full runs build the Linux
       # packages so a release tag never finds out first (the release workflow builds them all)
